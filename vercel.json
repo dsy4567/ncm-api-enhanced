@@ -20,5 +20,6 @@
   "env": {
     "NODE_ENV": "production",
     "ENABLE_FLAC": "true"
-  }
+  },
+  { "regions": ["hkg1"] }
 }
